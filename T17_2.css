@@ -1,0 +1,26 @@
+/* Subrayado simple */
+.subrayado {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+/* Texto tachado */
+.tachado {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+}
+
+/* Doble línea (uso de overline + underline) */
+.doble-linea {
+    text-decoration: underline overline;
+    text-decoration-color: orange;
+    text-decoration-thickness: 3px;
+}
+
+/* Onda roja (wavy) */
+.onda-roja {
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: red;
+    text-decoration-thickness: 3px;
+}

@@ -1,0 +1,16 @@
+ /* Primer párrafo */
+        .parrafo1 {
+            font-family: Calibri, sans-serif;
+            font-size: 48px;
+            color: #008000; /* Verde */
+            letter-spacing: -2px; /* Espacio negativo entre letras */
+            word-spacing: -6px;   /* Espacio negativo entre palabras */
+        }
+
+        /* Segundo párrafo */
+        .parrafo2 {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 22px;
+            letter-spacing: 8px;  /* Espacio grande entre letras */
+            word-spacing: 25px;   /* Espacio grande entre palabras */
+        }
